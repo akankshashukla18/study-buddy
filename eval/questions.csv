@@ -1,0 +1,21 @@
+question,page
+What is the difference between classification and regression?,1
+What are labels used for in training?,1
+How can I tell that my model memorised the training data?,2
+How do I reduce overfitting?,2
+What does recall measure?,3
+When is accuracy misleading?,3
+How does ID3 choose a split?,4
+How does a random forest make its decision?,4
+What does backpropagation do?,5
+What sets the step size when weights change?,5
+How do I choose k?,6
+Why should features be scaled before grouping points?,6
+Why do transformers need positional encodings?,7
+What is a language model trained to predict?,7
+How does RAG lower hallucination?,8
+What happens if the wrong passage is found?,8
+My model is great in practice but fails in the exam. Why?,2
+Which method finds groups without any answers given?,6
+How does a model know which words matter to each other?,7
+What is the balance between precision and recall called?,3
